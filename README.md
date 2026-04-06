@@ -4,7 +4,6 @@ Beauty product landing page with slider, animations and WhatsApp order feature
 # 🌸 Husan-e-Mahal – Beauty Landing Page
 
 A modern and responsive beauty product landing page built using HTML, CSS, and JavaScript.
-
 ## ✨ Features
 
 * Hero slider with product images
