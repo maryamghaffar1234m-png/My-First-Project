@@ -35,7 +35,5 @@ A modern and responsive beauty product landing page built using HTML, CSS, and J
 
 Order directly via WhatsApp button on the website.
 
----
-
 💖 Made with passion for beauty & design
 
